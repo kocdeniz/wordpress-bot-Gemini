@@ -1,0 +1,28 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Environment variables
+.env
+
+# Logs
+*.log
+logs/
+bot.log
+
+# Database
+*.sqlite3
+*.sqlite
+
+# Thumbnails / Generated images
+thumbnails/
+
+# Lock files (optional - uncomment if you don't want to commit)
+# uv.lock

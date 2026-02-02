@@ -1,0 +1,15 @@
+[project]
+name = "wordpress-bot"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "google-genai>=0.2.0",
+    "markdown>=3.10.1",
+    "pillow>=12.1.0",
+    "pygments>=2.19.2",
+    "python-dotenv>=1.2.1",
+    "requests>=2.32.5",
+    "tenacity>=9.1.2",
+]
